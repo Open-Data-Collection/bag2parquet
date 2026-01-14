@@ -77,6 +77,12 @@ Data is downloaded from [PDOK](https://www.pdok.nl/), the official Dutch governm
 - ~4GB disk space for download
 - ~8GB RAM for processing
 
+## Free to use
+
+This tool was created out of personal interest to make Dutch address data more accessible. You are free to use, modify, and distribute this code under the GPL-3.0 license.
+
+If you need a bulletproof, up-to-date, and ready-to-use BAG extract without running the conversion yourself, check out [geotoko.nl/datasets](https://geotoko.nl/datasets).
+
 ## License
 
 GPL-3.0 - See [LICENSE](LICENSE) for details.
@@ -84,3 +90,5 @@ GPL-3.0 - See [LICENSE](LICENSE) for details.
 ---
 
 Part of [Open Data Collection](https://www.opendatacollection.com)
+
+🦆
